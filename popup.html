@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { font-family: system-ui, sans-serif; width: 360px; margin: 0; padding: 12px; }
+    #config { display: grid; gap: 6px; margin-bottom: 10px; }
+    input, button { padding: 6px 8px; font-size: 13px; }
+    #chat { border: 1px solid #ccc; border-radius: 6px; padding: 8px; height: 220px; overflow-y: auto; white-space: pre-wrap; margin-bottom: 8px; font-size: 13px; }
+    .msg { margin-bottom: 8px; }
+    .user { font-weight: 600; }
+    #form { display: flex; gap: 6px; }
+    #message { flex: 1; }
+  </style>
+</head>
+<body>
+  <div id="config">
+    <input id="workerUrl" type="url" placeholder="https://your-worker.workers.dev" />
+    <input id="apiKey" type="password" placeholder="MARK_API_KEY" />
+  </div>
+  <div id="chat"></div>
+  <form id="form">
+    <input id="message" type="text" placeholder="Ask about Roblox Lua..." required />
+    <button type="submit">Send</button>
+  </form>
+  <script src="popup.js"></script>
+</body>
+</html>

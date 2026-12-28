@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Mark AI — Roblox Assistant",
+  "version": "1.0.0",
+  "description": "Chat with Mark AI for Roblox Lua, Studio workflows, and debugging help.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
